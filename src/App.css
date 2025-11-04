@@ -1,0 +1,10 @@
+body{
+    text-align: center;
+}
+button{
+    margin-top: 60px;
+    background-color: turquoise;
+    height: 35px;
+    width: 15%;
+    margin-right: 15px;
+}
